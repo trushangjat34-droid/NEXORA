@@ -5,7 +5,10 @@
   "description": "NEXORA V1 - The Next Era of Work. Local-first productivity app shell.",
   "type": "module",
   "scripts": {
+    "setup": "node setup.mjs",
+    "predev": "node setup.mjs",
     "dev": "vite",
+    "prebuild": "node setup.mjs",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview"
   },
